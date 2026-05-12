@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>浪人社区 - 室内冲浪玩家交流平台</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <div id="app">
+    <!-- 顶部导航 -->
+    <header class="header">
+      <h1 class="header-title">浪人社区</h1>
+      <span class="header-sub">室内冲浪玩家交流平台</span>
+    </header>
+
+    <!-- 页面容器 -->
+    <main class="main">
+      <!-- 排名页 -->
+      <section id="page-rank" class="page active">
+        <div class="page-header">
+          <h2>玩家排名</h2>
+          <p class="subtitle">完成招式挑战获取积分，冲击排行榜</p>
+        </div>
+        <div class="trick-legend">
+          <h3>招式积分表</h3>
+          <div class="trick-tags">
+            <span class="tag">正脚AIR 1分</span>
+            <span class="tag">反脚AIR 1分</span>
+            <span class="tag">池边正脚跳发 1.5分</span>
+            <span class="tag">池边反脚跳发 1.5分</span>
+            <span class="tag">蹲转FS360 2分</span>
+            <span class="tag">蹲转BS360 2分</span>
+            <span class="tag">站转FS360 3分</span>
+            <span class="tag">站转BS360 3分</span>
+            <span class="tag">AIR FS360 5分</span>
+            <span class="tag">AIR BS360 5分</span>
+            <span class="tag">shuvit180 5分</span>
+            <span class="tag highlight">shuvit360 10分</span>
+          </div>
+        </div>
+        <div class="rank-list" id="rank-list"></div>
+      </section>
+
+      <!-- 冲浪公园页 -->
+      <section id="page-parks" class="page">
+        <div class="page-header">
+          <h2>冲浪公园</h2>
+          <p class="subtitle">找到离你最近的室内冲浪场馆</p>
+        </div>
+        <div class="search-bar">
+          <i class="fas fa-search"></i>
+          <input type="text" placeholder="搜索冲浪公园..." id="park-search">
+        </div>
+        <div class="park-grid" id="park-grid"></div>
+      </section>
+
+      <!-- 照片墙页 -->
+      <section id="page-photos" class="page">
+        <div class="page-header">
+          <h2>照片墙</h2>
+          <p class="subtitle">分享你的冲浪精彩瞬间</p>
+        </div>
+        <div class="photo-wall" id="photo-wall"></div>
+      </section>
+
+      <!-- 教学视频页 -->
+      <section id="page-videos" class="page">
+        <div class="page-header">
+          <h2>教学视频</h2>
+          <p class="subtitle">从零开始学室内冲浪</p>
+        </div>
+        <div class="video-list" id="video-list"></div>
+      </section>
+
+      <!-- 招式挑战页 -->
+      <section id="page-tricks" class="page">
+        <div class="page-header">
+          <h2>招式挑战</h2>
+          <p class="subtitle">上传视频完成挑战，获取积分</p>
+        </div>
+        <div class="trick-list" id="trick-list"></div>
+      </section>
+
+      <!-- 二手交易页 -->
+      <section id="page-market" class="page">
+        <div class="page-header">
+          <h2>二手交易</h2>
+          <p class="subtitle">冲浪装备闲置交换</p>
+        </div>
+        <div class="market-disclaimer">
+          <i class="fas fa-exclamation-triangle"></i>
+          <div>
+            <strong>交易须知</strong>
+            <p>本平台仅提供信息展示服务，所有交易由买卖双方自行完成，平台不承担任何交易责任。严禁发布假冒伪劣商品及虚假信息。请买家仔细核实商品信息，谨防诈骗。如遇纠纷，请自行协商解决或通过法律途径维权。</p>
+          </div>
+        </div>
+        <div class="market-grid" id="market-grid"></div>
+      </section>
+    </main>
+
+    <!-- 底部导航 -->
+    <nav class="tab-bar">
+      <a class="tab-item active" data-page="rank">
+        <i class="fas fa-trophy"></i>
+        <span>排名</span>
+      </a>
+      <a class="tab-item" data-page="parks">
+        <i class="fas fa-map-marker-alt"></i>
+        <span>公园</span>
+      </a>
+      <a class="tab-item" data-page="photos">
+        <i class="fas fa-images"></i>
+        <span>照片</span>
+      </a>
+      <a class="tab-item" data-page="videos">
+        <i class="fas fa-play-circle"></i>
+        <span>教学</span>
+      </a>
+      <a class="tab-item" data-page="tricks">
+        <i class="fas fa-bolt"></i>
+        <span>挑战</span>
+      </a>
+      <a class="tab-item" data-page="market">
+        <i class="fas fa-store"></i>
+        <span>交易</span>
+      </a>
+    </nav>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
